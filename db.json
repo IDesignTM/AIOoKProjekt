@@ -1,0 +1,39 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Coca Cola",
+            "expire_date": "2027-06-01",
+            "amount": 3,
+            "tags": ["Soda"],
+            "categoryId": 1
+        },
+        {
+            "id": 2,
+            "name": "Sprite",
+            "expire_date": "2026-12-14",
+            "amount": 1,
+            "tags": ["Soda"],
+            "categoryId": 1
+        },
+        {
+            "id": 3,
+            "name": "Hamburger",
+            "expire_date": "2026-06-01",
+            "amount": 2,
+            "tags": ["Unhealthy"],
+            "categoryId": 2
+        }
+    ],
+
+    "categories": [
+        {
+            "id": 1,
+            "name": "Drinks"
+        },
+        {
+            "id": 2,
+            "name": "FastFoods"
+        }
+    ]
+}
