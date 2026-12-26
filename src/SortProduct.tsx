@@ -14,7 +14,7 @@ export default function SortProduct({order, onSort}: SortProductProps) {
       }
     }}>
       <option value={'asc'}>Expire Date ↑</option>
-      <option value={'desc'}>Expire date ↓</option>
+      <option value={'desc'}>Expire Date ↓</option>
     </select>
   )
 }

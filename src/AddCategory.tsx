@@ -9,7 +9,7 @@ export default function AddCategory({ onAdd }: { onAdd: (name: string) => void }
     }
 
     setName('');
-    onAdd(name)
+    onAdd(name.trim())
   }
 
   return (
