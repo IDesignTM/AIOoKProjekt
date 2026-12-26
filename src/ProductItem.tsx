@@ -5,7 +5,7 @@ import './Products.css'
 interface ProductItemProps {
   product: Product,
   categoryName: string,
-  onDelete(id: number) : void
+  onDelete(id: string) : void
 }
 
 export default function ProductItem({product, categoryName, onDelete}: ProductItemProps) {
@@ -21,14 +21,20 @@ export default function ProductItem({product, categoryName, onDelete}: ProductIt
 
 
   return (
-    <li className={expirationStatus}>
-      <Link to={`/products/${product.id}`}>{product.name}</Link>
-      Expire date: {product.expire_date.toLocaleDateString()}
-      Amount: {product.amount}
-      Category: {categoryName}
-      Tags: {product.tags.join(', ')}
-      <Link to={`/products/${product.id}/edit`}>Edit</Link>
-      <button onClick={() => onDelete(product.id)}>Delete</button>
+    <li className={`product-item ${expirationStatus}`}>
+      <div className="product-info">
+        <Link className="product-name" to={`/products/${product.id}`}>{product.name}</Link>
+        <div className="product-meta">
+          <span>Expire date: {product.expire_date.toLocaleDateString()}</span>
+          <span>Amount: {product.amount}</span>
+          <span>Category: {categoryName}</span>
+          <span>Tags: {product.tags.join(', ')}</span>
+        </div>
+      </div>
+      <div className="product-actions">
+        <Link className="btn-edit" to={`/products/${product.id}/edit`}>Edit</Link>
+        <button className="btn-delete" onClick={() => onDelete(product.id)}>Delete</button>
+      </div>
     </li>
   )
 }
